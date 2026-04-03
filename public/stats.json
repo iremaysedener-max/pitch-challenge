@@ -1,0 +1,2183 @@
+{
+  "özet": "9️⃣| Gerçekleşen Pitch Challenge | İstanbulx5 & Ankarax2 & İzmirx2 | Mart'22-Ekim'24\n8️⃣ | İş birliği | Alesta Elektronik Teknoloji Yatırım A.Ş., APY Ventures, Girişim'23, Gdz Elektrik, Karşıyaka Belediyesi Kolektif Girişimcilik Merkezi, TEB, Moka, İş Bankası\n4️⃣9️⃣8️⃣| Gerçekleşen sunum\n3️⃣9️⃣5️⃣| Yer alan uniq startup\n6️⃣| Üç kez sunum gerçekleştiren startup | Packard Air Conditioning Technology, Sweephy ve SoilBiom,  VisporClub, Grower, Beespenser\n3️⃣8️⃣| İki kez sunum gerçekleştiren startup. \n1️⃣8️⃣8️⃣ | Pitch Challenge öncesi ya da sonrasında yatırım almış startup",
+  "toplam_uniq_girişim": 395,
+  "sektörel_dağılım": [
+    {
+      "sektör": "Healthtech",
+      "girişim_sayısı": 47
+    },
+    {
+      "sektör": "Edutech",
+      "girişim_sayısı": 36
+    },
+    {
+      "sektör": "Gaming",
+      "girişim_sayısı": 28
+    },
+    {
+      "sektör": "Marketplace",
+      "girişim_sayısı": 23
+    },
+    {
+      "sektör": "Social network",
+      "girişim_sayısı": 21
+    },
+    {
+      "sektör": "Agritech",
+      "girişim_sayısı": 21
+    },
+    {
+      "sektör": "SaaS",
+      "girişim_sayısı": 18
+    },
+    {
+      "sektör": "Sustainability",
+      "girişim_sayısı": 17
+    },
+    {
+      "sektör": "Foodtech",
+      "girişim_sayısı": 15
+    },
+    {
+      "sektör": "AI",
+      "girişim_sayısı": 14
+    },
+    {
+      "sektör": "Fintech",
+      "girişim_sayısı": 13
+    },
+    {
+      "sektör": "Energy",
+      "girişim_sayısı": 13
+    },
+    {
+      "sektör": "Fashion & Beauty",
+      "girişim_sayısı": 10
+    },
+    {
+      "sektör": "Logistics",
+      "girişim_sayısı": 9
+    },
+    {
+      "sektör": "Biotech",
+      "girişim_sayısı": 8
+    },
+    {
+      "sektör": "Social good",
+      "girişim_sayısı": 8
+    },
+    {
+      "sektör": "Hrtech",
+      "girişim_sayısı": 8
+    },
+    {
+      "sektör": "Sports",
+      "girişim_sayısı": 7
+    },
+    {
+      "sektör": "Mobility",
+      "girişim_sayısı": 7
+    },
+    {
+      "sektör": "Productivity",
+      "girişim_sayısı": 6
+    },
+    {
+      "sektör": "Deeptech",
+      "girişim_sayısı": 6
+    },
+    {
+      "sektör": "IoT",
+      "girişim_sayısı": 4
+    },
+    {
+      "sektör": "Software",
+      "girişim_sayısı": 4
+    },
+    {
+      "sektör": "Marketing",
+      "girişim_sayısı": 4
+    },
+    {
+      "sektör": "AR-VR",
+      "girişim_sayısı": 4
+    },
+    {
+      "sektör": "Electronics",
+      "girişim_sayısı": 3
+    },
+    {
+      "sektör": "Construction",
+      "girişim_sayısı": 3
+    },
+    {
+      "sektör": "Legaltech",
+      "girişim_sayısı": 3
+    },
+    {
+      "sektör": "Web3",
+      "girişim_sayısı": 3
+    },
+    {
+      "sektör": "Occupational safety",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Design",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Digital Agency",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Advertisement",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Cybersecurity",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Agency",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Animal",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Mechanics",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Travel",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Event",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Wellness",
+      "girişim_sayısı": 2
+    },
+    {
+      "sektör": "Aviationtech",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "Smart home",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "NFT",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "Dating",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "Content",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "Hotel",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "Customer acquisition",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "Customer satisfaction",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "Cloud",
+      "girişim_sayısı": 1
+    },
+    {
+      "sektör": "Insurance",
+      "girişim_sayısı": 1
+    }
+  ],
+  "uniq_girişimler": [
+    {
+      "no": 1,
+      "girişim_adı": "Biopols",
+      "sektör": "Biotech"
+    },
+    {
+      "no": 2,
+      "girişim_adı": "Sweephy",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 3,
+      "girişim_adı": "Packard",
+      "sektör": "IoT"
+    },
+    {
+      "no": 4,
+      "girişim_adı": "Senyorapp",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 5,
+      "girişim_adı": "Onarfa",
+      "sektör": "Electronics"
+    },
+    {
+      "no": 6,
+      "girişim_adı": "Scoutli",
+      "sektör": "Sports"
+    },
+    {
+      "no": 7,
+      "girişim_adı": "F-Ray",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 8,
+      "girişim_adı": "Hibuddy",
+      "sektör": "Social network"
+    },
+    {
+      "no": 9,
+      "girişim_adı": "Some Carbon",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 10,
+      "girişim_adı": "Grower",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 11,
+      "girişim_adı": "Enhencer",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 12,
+      "girişim_adı": "GlaucoT",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 13,
+      "girişim_adı": "Varsapp",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 14,
+      "girişim_adı": "Blueit",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 15,
+      "girişim_adı": "Be Right Back",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 16,
+      "girişim_adı": "Piagmo",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 17,
+      "girişim_adı": "Tolkido",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 18,
+      "girişim_adı": "VisporClub",
+      "sektör": "Sports"
+    },
+    {
+      "no": 19,
+      "girişim_adı": "Citory",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 20,
+      "girişim_adı": "Peptask",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 21,
+      "girişim_adı": "Aantbee",
+      "sektör": "Mobility"
+    },
+    {
+      "no": 22,
+      "girişim_adı": "Fitcheck",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 23,
+      "girişim_adı": "KidLab",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 24,
+      "girişim_adı": "Land of Chasers",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 25,
+      "girişim_adı": "Mavikanatlar",
+      "sektör": "Aviationtech"
+    },
+    {
+      "no": 26,
+      "girişim_adı": "SoilBiom",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 27,
+      "girişim_adı": "MegScope",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 28,
+      "girişim_adı": "Moby Coach",
+      "sektör": "Sports"
+    },
+    {
+      "no": 29,
+      "girişim_adı": "Rebiocyclers",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 30,
+      "girişim_adı": "Tare Tech",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 31,
+      "girişim_adı": "Agriverts",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 32,
+      "girişim_adı": "Kentimiz/Milu",
+      "sektör": "Social network"
+    },
+    {
+      "no": 33,
+      "girişim_adı": "Musichool",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 34,
+      "girişim_adı": "Postuby",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 35,
+      "girişim_adı": "ACTIMI",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 36,
+      "girişim_adı": "Avokadio",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 37,
+      "girişim_adı": "B4AFC- Business for Aging Friendly Community",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 38,
+      "girişim_adı": "Berk İnovasyon",
+      "sektör": "Occupational safety"
+    },
+    {
+      "no": 39,
+      "girişim_adı": "Beşinci Kural",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 40,
+      "girişim_adı": "BidApp",
+      "sektör": "Software"
+    },
+    {
+      "no": 41,
+      "girişim_adı": "Biolive",
+      "sektör": "Biotech"
+    },
+    {
+      "no": 42,
+      "girişim_adı": "BIUNIQ",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 43,
+      "girişim_adı": "CatchPad",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 44,
+      "girişim_adı": "Co Print 3D Printer Technologies",
+      "sektör": "Design"
+    },
+    {
+      "no": 45,
+      "girişim_adı": "Cognibooster",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 46,
+      "girişim_adı": "Dashport",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 47,
+      "girişim_adı": "Traick",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 48,
+      "girişim_adı": "Decaid",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 49,
+      "girişim_adı": "Dokun",
+      "sektör": "Social good"
+    },
+    {
+      "no": 50,
+      "girişim_adı": "Dorm",
+      "sektör": "Social network"
+    },
+    {
+      "no": 51,
+      "girişim_adı": "Endless Fairs",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 52,
+      "girişim_adı": "GreaTR",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 53,
+      "girişim_adı": "Hamata",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 54,
+      "girişim_adı": "HeyBooster",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 55,
+      "girişim_adı": "HydroBorPEM Fuel Cell Technologies",
+      "sektör": "Energy"
+    },
+    {
+      "no": 56,
+      "girişim_adı": "Icarbon Kimya",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 57,
+      "girişim_adı": "Infleap",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 58,
+      "girişim_adı": "Ixrone",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 59,
+      "girişim_adı": "Kolay Yıka",
+      "sektör": "Smart home"
+    },
+    {
+      "no": 60,
+      "girişim_adı": "Köstebek",
+      "sektör": "Social good"
+    },
+    {
+      "no": 61,
+      "girişim_adı": "Labla",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 62,
+      "girişim_adı": "Latissim",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 63,
+      "girişim_adı": "Malty Foods",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 64,
+      "girişim_adı": "OEB Kaykay",
+      "sektör": "Sports"
+    },
+    {
+      "no": 65,
+      "girişim_adı": "PACS Assistant/Radiologics",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 66,
+      "girişim_adı": "Re-Fil",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 67,
+      "girişim_adı": "Sekiz Games",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 68,
+      "girişim_adı": "Shefacio",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 69,
+      "girişim_adı": "TelePhysio",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 70,
+      "girişim_adı": "Togi Teknoloji",
+      "sektör": "Energy"
+    },
+    {
+      "no": 71,
+      "girişim_adı": "Uper Agency",
+      "sektör": "Digital Agency"
+    },
+    {
+      "no": 72,
+      "girişim_adı": "Yena Engineering",
+      "sektör": "Construction"
+    },
+    {
+      "no": 73,
+      "girişim_adı": "Zingo",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 74,
+      "girişim_adı": "ActiveWear 2.0/ WearTechClub",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 75,
+      "girişim_adı": "Asisteer",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 76,
+      "girişim_adı": "Cellorama",
+      "sektör": "Biotech"
+    },
+    {
+      "no": 77,
+      "girişim_adı": "Certifyt",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 78,
+      "girişim_adı": "Conneft",
+      "sektör": "NFT"
+    },
+    {
+      "no": 79,
+      "girişim_adı": "EyeCheckup",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 80,
+      "girişim_adı": "FieldTask",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 81,
+      "girişim_adı": "From Your Eyes",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 82,
+      "girişim_adı": "Getdehealth",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 83,
+      "girişim_adı": "GrakGrakCargo",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 84,
+      "girişim_adı": "Hoodup/Holl",
+      "sektör": "Social network"
+    },
+    {
+      "no": 85,
+      "girişim_adı": "Hydra/Aladin Mind",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 86,
+      "girişim_adı": "Hydrolyx",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 87,
+      "girişim_adı": "Kahvegibikahve",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 88,
+      "girişim_adı": "Kidolog",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 89,
+      "girişim_adı": "Locup",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 90,
+      "girişim_adı": "Lojipark",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 91,
+      "girişim_adı": "Magfi",
+      "sektör": "Advertisement"
+    },
+    {
+      "no": 92,
+      "girişim_adı": "Malwation/ThreatZone",
+      "sektör": "Cybersecurity"
+    },
+    {
+      "no": 93,
+      "girişim_adı": "Medroco",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 94,
+      "girişim_adı": "Metaversy",
+      "sektör": "Social network"
+    },
+    {
+      "no": 95,
+      "girişim_adı": "Mevzu APP",
+      "sektör": "Dating"
+    },
+    {
+      "no": 96,
+      "girişim_adı": "Mizanplus",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 97,
+      "girişim_adı": "NFS Fonksiyonel Gıda/Chiamore",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 98,
+      "girişim_adı": "Payeni",
+      "sektör": "Hrtech"
+    },
+    {
+      "no": 99,
+      "girişim_adı": "Peerbie",
+      "sektör": "Productivity"
+    },
+    {
+      "no": 100,
+      "girişim_adı": "Peyk",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 101,
+      "girişim_adı": "Proust",
+      "sektör": "Legaltech"
+    },
+    {
+      "no": 102,
+      "girişim_adı": "Ratic",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 103,
+      "girişim_adı": "Rebilet",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 104,
+      "girişim_adı": "RNV Analytics /K-Libre",
+      "sektör": "Agency"
+    },
+    {
+      "no": 105,
+      "girişim_adı": "Smesh",
+      "sektör": "Social network"
+    },
+    {
+      "no": 106,
+      "girişim_adı": "StillFly",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 107,
+      "girişim_adı": "Tahsilist",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 108,
+      "girişim_adı": "Tamly",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 109,
+      "girişim_adı": "Techsign",
+      "sektör": "AI"
+    },
+    {
+      "no": 110,
+      "girişim_adı": "Terapizy",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 111,
+      "girişim_adı": "Teraryum App",
+      "sektör": "Social network"
+    },
+    {
+      "no": 112,
+      "girişim_adı": "Validos",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 113,
+      "girişim_adı": "Walkers",
+      "sektör": "Social good"
+    },
+    {
+      "no": 114,
+      "girişim_adı": "WatchersVision",
+      "sektör": "Cybersecurity"
+    },
+    {
+      "no": 115,
+      "girişim_adı": "Yodiviki",
+      "sektör": "AI"
+    },
+    {
+      "no": 116,
+      "girişim_adı": "AGON Biotech",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 117,
+      "girişim_adı": "Asklepion Hızlı Sağlık",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 118,
+      "girişim_adı": "Car4Future",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 119,
+      "girişim_adı": "Ciel",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 120,
+      "girişim_adı": "Dijital Odyogram",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 121,
+      "girişim_adı": "Farmalog",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 122,
+      "girişim_adı": "FitlyHub",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 123,
+      "girişim_adı": "Happy Diet",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 124,
+      "girişim_adı": "Hekimanne",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 125,
+      "girişim_adı": "Hello Experto",
+      "sektör": "Social network"
+    },
+    {
+      "no": 126,
+      "girişim_adı": "Justhink",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 127,
+      "girişim_adı": "Kanguru Pack",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 128,
+      "girişim_adı": "Levinyouth",
+      "sektör": "Social good"
+    },
+    {
+      "no": 129,
+      "girişim_adı": "Louder",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 130,
+      "girişim_adı": "Meshine",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 131,
+      "girişim_adı": "Ne Ekersen",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 132,
+      "girişim_adı": "Organic Sisters Toys",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 133,
+      "girişim_adı": "Özgelecek",
+      "sektör": "Social network"
+    },
+    {
+      "no": 134,
+      "girişim_adı": "Pawch/Healthy Race",
+      "sektör": "Animal"
+    },
+    {
+      "no": 135,
+      "girişim_adı": "Peddon",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 136,
+      "girişim_adı": "Pet Mate",
+      "sektör": "Social network"
+    },
+    {
+      "no": 137,
+      "girişim_adı": "Playard",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 138,
+      "girişim_adı": "Rebee",
+      "sektör": "Social good"
+    },
+    {
+      "no": 139,
+      "girişim_adı": "Riscode",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 140,
+      "girişim_adı": "Salty Enerji",
+      "sektör": "Energy"
+    },
+    {
+      "no": 141,
+      "girişim_adı": "Scootable",
+      "sektör": "Mobility"
+    },
+    {
+      "no": 142,
+      "girişim_adı": "Seçkiner Teknoloji/ ilacat",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 143,
+      "girişim_adı": "Sihhatly",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 144,
+      "girişim_adı": "Smart Agritech",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 145,
+      "girişim_adı": "Swatchloop",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 146,
+      "girişim_adı": "Tengoku",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 147,
+      "girişim_adı": "TF Trip",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 148,
+      "girişim_adı": "Toprak Mekatronik",
+      "sektör": "Social good"
+    },
+    {
+      "no": 149,
+      "girişim_adı": "TraderBag/Defy",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 150,
+      "girişim_adı": "Uniqgene",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 151,
+      "girişim_adı": "Yedir",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 152,
+      "girişim_adı": "Aivigo",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 153,
+      "girişim_adı": "Bakiyem",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 154,
+      "girişim_adı": "CamentaSystems-ALISA",
+      "sektör": "Software"
+    },
+    {
+      "no": 155,
+      "girişim_adı": "CaryyVibe",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 156,
+      "girişim_adı": "Cleva",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 157,
+      "girişim_adı": "Crowia",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 158,
+      "girişim_adı": "Crowlink",
+      "sektör": "IoT"
+    },
+    {
+      "no": 159,
+      "girişim_adı": "Çorap",
+      "sektör": "Marketing"
+    },
+    {
+      "no": 160,
+      "girişim_adı": "DeJureAI",
+      "sektör": "Legaltech"
+    },
+    {
+      "no": 161,
+      "girişim_adı": "Dome Metamars",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 162,
+      "girişim_adı": "Drivers",
+      "sektör": "Mobility"
+    },
+    {
+      "no": 163,
+      "girişim_adı": "Ecoscient",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 164,
+      "girişim_adı": "Freshsens",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 165,
+      "girişim_adı": "Iftech",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 166,
+      "girişim_adı": "Kalp VR/ Pi VR",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 167,
+      "girişim_adı": "Kodgem",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 168,
+      "girişim_adı": "Kuasar",
+      "sektör": "AI"
+    },
+    {
+      "no": 169,
+      "girişim_adı": "Kybele’s Garden",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 170,
+      "girişim_adı": "Listiyo",
+      "sektör": "Productivity"
+    },
+    {
+      "no": 171,
+      "girişim_adı": "Memoritory",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 172,
+      "girişim_adı": "Openpad/Finceptor",
+      "sektör": "Web3"
+    },
+    {
+      "no": 173,
+      "girişim_adı": "Patentpath",
+      "sektör": "Legaltech"
+    },
+    {
+      "no": 174,
+      "girişim_adı": "Petware",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 175,
+      "girişim_adı": "PhysisCorp_StoryU",
+      "sektör": "Social network"
+    },
+    {
+      "no": 176,
+      "girişim_adı": "Poliark",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 177,
+      "girişim_adı": "Refresh",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 178,
+      "girişim_adı": "Retinow",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 179,
+      "girişim_adı": "Sparkler",
+      "sektör": "AI"
+    },
+    {
+      "no": 180,
+      "girişim_adı": "Teklifim Gelsin",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 181,
+      "girişim_adı": "Telwee",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 182,
+      "girişim_adı": "Teraryum",
+      "sektör": "Social network"
+    },
+    {
+      "no": 183,
+      "girişim_adı": "Testint",
+      "sektör": "Deeptech"
+    },
+    {
+      "no": 184,
+      "girişim_adı": "The Clico",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 185,
+      "girişim_adı": "Trifles Games",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 186,
+      "girişim_adı": "Unitinia Educational",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 187,
+      "girişim_adı": "Vegan Deri/ Actino Biotech",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 188,
+      "girişim_adı": "Wear's",
+      "sektör": "AR-VR"
+    },
+    {
+      "no": 189,
+      "girişim_adı": "Zeytinyağı ile",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 190,
+      "girişim_adı": "Advicemy",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 191,
+      "girişim_adı": "Alize",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 192,
+      "girişim_adı": "Appvest",
+      "sektör": "AI"
+    },
+    {
+      "no": 193,
+      "girişim_adı": "Archi's Academy",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 194,
+      "girişim_adı": "BadLab Games",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 195,
+      "girişim_adı": "Beespenser",
+      "sektör": "Deeptech"
+    },
+    {
+      "no": 196,
+      "girişim_adı": "Bi'adım",
+      "sektör": "Sports"
+    },
+    {
+      "no": 197,
+      "girişim_adı": "Bırakırım",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 198,
+      "girişim_adı": "Bulut Makina",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 199,
+      "girişim_adı": "Crop Genius",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 200,
+      "girişim_adı": "Datascope",
+      "sektör": "AI"
+    },
+    {
+      "no": 201,
+      "girişim_adı": "Dedicade Studios",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 202,
+      "girişim_adı": "E- soru",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 203,
+      "girişim_adı": "EcoAstero",
+      "sektör": "IoT"
+    },
+    {
+      "no": 204,
+      "girişim_adı": "Ekiptesin AI",
+      "sektör": "AI"
+    },
+    {
+      "no": 205,
+      "girişim_adı": "Endep",
+      "sektör": "Mechanics"
+    },
+    {
+      "no": 206,
+      "girişim_adı": "Equal Games",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 207,
+      "girişim_adı": "Esular",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 208,
+      "girişim_adı": "Fenix",
+      "sektör": "Agency"
+    },
+    {
+      "no": 209,
+      "girişim_adı": "For Physicians",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 210,
+      "girişim_adı": "Gamegine / Game Circle",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 211,
+      "girişim_adı": "Genixo/Catchupper",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 212,
+      "girişim_adı": "Icon Game Studio",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 213,
+      "girişim_adı": "KartZip",
+      "sektör": "Mobility"
+    },
+    {
+      "no": 214,
+      "girişim_adı": "Kfobix",
+      "sektör": "Energy"
+    },
+    {
+      "no": 215,
+      "girişim_adı": "Metadya",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 216,
+      "girişim_adı": "NaraXR",
+      "sektör": "AR-VR"
+    },
+    {
+      "no": 217,
+      "girişim_adı": "NoExit Games",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 218,
+      "girişim_adı": "Onezero - Voodoo",
+      "sektör": "AI"
+    },
+    {
+      "no": 219,
+      "girişim_adı": "Oxypome",
+      "sektör": "Biotech"
+    },
+    {
+      "no": 220,
+      "girişim_adı": "Papbil",
+      "sektör": "AI"
+    },
+    {
+      "no": 221,
+      "girişim_adı": "Playtoon",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 222,
+      "girişim_adı": "Predicta",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 223,
+      "girişim_adı": "Psychonative",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 224,
+      "girişim_adı": "PunGo",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 225,
+      "girişim_adı": "Pure Solutions/Milkapp",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 226,
+      "girişim_adı": "Okuma Adası/Readki",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 227,
+      "girişim_adı": "Rekrom",
+      "sektör": "Deeptech"
+    },
+    {
+      "no": 228,
+      "girişim_adı": "Revindus",
+      "sektör": "Mechanics"
+    },
+    {
+      "no": 229,
+      "girişim_adı": "Sfm/Costifier",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 230,
+      "girişim_adı": "Story Dump",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 231,
+      "girişim_adı": "Superwolf",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 232,
+      "girişim_adı": "Team V Games",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 233,
+      "girişim_adı": "Voltla",
+      "sektör": "Mobility"
+    },
+    {
+      "no": 234,
+      "girişim_adı": "Volvox",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 235,
+      "girişim_adı": "Wastelog",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 236,
+      "girişim_adı": "Air Archive",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 237,
+      "girişim_adı": "Apollo",
+      "sektör": "IoT"
+    },
+    {
+      "no": 238,
+      "girişim_adı": "AwayTake",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 239,
+      "girişim_adı": "Bekçi",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 240,
+      "girişim_adı": "Blog Team",
+      "sektör": "Content"
+    },
+    {
+      "no": 241,
+      "girişim_adı": "CreatorFront",
+      "sektör": "Social network"
+    },
+    {
+      "no": 242,
+      "girişim_adı": "Dactylogram",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 243,
+      "girişim_adı": "Digipest Control",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 244,
+      "girişim_adı": "Dijiyol/Gemka Lojistik",
+      "sektör": "Biotech"
+    },
+    {
+      "no": 245,
+      "girişim_adı": "Ecosus",
+      "sektör": "Energy"
+    },
+    {
+      "no": 246,
+      "girişim_adı": "Epicurus",
+      "sektör": "Social network"
+    },
+    {
+      "no": 247,
+      "girişim_adı": "Esebze",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 248,
+      "girişim_adı": "Fieldtech",
+      "sektör": "Deeptech"
+    },
+    {
+      "no": 249,
+      "girişim_adı": "Funble",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 250,
+      "girişim_adı": "Hologrart",
+      "sektör": "Web3"
+    },
+    {
+      "no": 251,
+      "girişim_adı": "Hustles",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 252,
+      "girişim_adı": "IBot.run",
+      "sektör": "AI"
+    },
+    {
+      "no": 253,
+      "girişim_adı": "Influseloop",
+      "sektör": "Productivity"
+    },
+    {
+      "no": 254,
+      "girişim_adı": "Intelligal",
+      "sektör": "Digital Agency"
+    },
+    {
+      "no": 255,
+      "girişim_adı": "Kampyeri",
+      "sektör": "Travel"
+    },
+    {
+      "no": 256,
+      "girişim_adı": "Katrena",
+      "sektör": "Energy"
+    },
+    {
+      "no": 257,
+      "girişim_adı": "Keep Walk",
+      "sektör": "Energy"
+    },
+    {
+      "no": 258,
+      "girişim_adı": "KiDoSe",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 259,
+      "girişim_adı": "Kredibilite",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 260,
+      "girişim_adı": "Mio/Novus",
+      "sektör": "Event"
+    },
+    {
+      "no": 261,
+      "girişim_adı": "Moda App",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 262,
+      "girişim_adı": "New Hit Games",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 263,
+      "girişim_adı": "Optimimax",
+      "sektör": "AI"
+    },
+    {
+      "no": 264,
+      "girişim_adı": "Past App",
+      "sektör": "Travel"
+    },
+    {
+      "no": 265,
+      "girişim_adı": "Plantero",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 266,
+      "girişim_adı": "Rhodark",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 267,
+      "girişim_adı": "Rise Hotel Booking",
+      "sektör": "Hotel"
+    },
+    {
+      "no": 268,
+      "girişim_adı": "Shipping From Turkiye",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 269,
+      "girişim_adı": "Spektra",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 270,
+      "girişim_adı": "Sporsepeti",
+      "sektör": "Sports"
+    },
+    {
+      "no": 271,
+      "girişim_adı": "Suntopia",
+      "sektör": "Energy"
+    },
+    {
+      "no": 272,
+      "girişim_adı": "Tarımda Dijital Dönüşüm",
+      "sektör": "Productivity"
+    },
+    {
+      "no": 273,
+      "girişim_adı": "Ufkabakan",
+      "sektör": "Energy"
+    },
+    {
+      "no": 274,
+      "girişim_adı": "Unutmuyoruz",
+      "sektör": "Social good"
+    },
+    {
+      "no": 275,
+      "girişim_adı": "Urban Smart",
+      "sektör": "Mobility"
+    },
+    {
+      "no": 276,
+      "girişim_adı": "Üretici Port",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 277,
+      "girişim_adı": "VanGo",
+      "sektör": "Mobility"
+    },
+    {
+      "no": 278,
+      "girişim_adı": "We Are In VR",
+      "sektör": "AR-VR"
+    },
+    {
+      "no": 279,
+      "girişim_adı": "Webagron",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 280,
+      "girişim_adı": "YachingVerse",
+      "sektör": "AR-VR"
+    },
+    {
+      "no": 281,
+      "girişim_adı": "3pmetrics",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 282,
+      "girişim_adı": "AhiCommerce",
+      "sektör": "Marketing"
+    },
+    {
+      "no": 283,
+      "girişim_adı": "AIHear Teknoloji",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 284,
+      "girişim_adı": "Airborne",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 285,
+      "girişim_adı": "MediTechLabs",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 286,
+      "girişim_adı": "Bionome Innovation and Technology Ltd.",
+      "sektör": "Biotech"
+    },
+    {
+      "no": 287,
+      "girişim_adı": "Binclusive",
+      "sektör": "Marketing"
+    },
+    {
+      "no": 288,
+      "girişim_adı": "BridgeX",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 289,
+      "girişim_adı": "Collabrity",
+      "sektör": "Marketing"
+    },
+    {
+      "no": 290,
+      "girişim_adı": "Co-nurse",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 291,
+      "girişim_adı": "Dgmos Platform",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 292,
+      "girişim_adı": "Ecofoni",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 293,
+      "girişim_adı": "EPSİLON",
+      "sektör": "Energy"
+    },
+    {
+      "no": 294,
+      "girişim_adı": "Farmhood",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 295,
+      "girişim_adı": "FZS",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 296,
+      "girişim_adı": "GameSense",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 297,
+      "girişim_adı": "Gear R&D Engineering inc.",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 298,
+      "girişim_adı": "GCS Network | Global Cyber Security Network Network",
+      "sektör": "Social network"
+    },
+    {
+      "no": 299,
+      "girişim_adı": "Handler - Hand Shake with AI",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 300,
+      "girişim_adı": "HEMPRY",
+      "sektör": "Biotech"
+    },
+    {
+      "no": 301,
+      "girişim_adı": "Herkes İçin Müzik",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 302,
+      "girişim_adı": "Incore",
+      "sektör": "AI"
+    },
+    {
+      "no": 303,
+      "girişim_adı": "Innorare",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 304,
+      "girişim_adı": "Intersection",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 305,
+      "girişim_adı": "Kidu",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 306,
+      "girişim_adı": "ForestGuard",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 307,
+      "girişim_adı": "Lath",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 308,
+      "girişim_adı": "Leadport",
+      "sektör": "Customer acquisition"
+    },
+    {
+      "no": 309,
+      "girişim_adı": "Link Robotics",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 310,
+      "girişim_adı": "LinqiApp",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 311,
+      "girişim_adı": "Meetgate AI",
+      "sektör": "Hrtech"
+    },
+    {
+      "no": 312,
+      "girişim_adı": "Modivu",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 313,
+      "girişim_adı": "OneNewOne AI Based Recruitment Management System",
+      "sektör": "Hrtech"
+    },
+    {
+      "no": 314,
+      "girişim_adı": "OpticVS",
+      "sektör": "Occupational safety"
+    },
+    {
+      "no": 315,
+      "girişim_adı": "Patile App",
+      "sektör": "Animal"
+    },
+    {
+      "no": 316,
+      "girişim_adı": "PEPTEAM",
+      "sektör": "Hrtech"
+    },
+    {
+      "no": 317,
+      "girişim_adı": "Phoenix",
+      "sektör": "Energy"
+    },
+    {
+      "no": 318,
+      "girişim_adı": "Plavel",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 319,
+      "girişim_adı": "Poder",
+      "sektör": "Construction"
+    },
+    {
+      "no": 320,
+      "girişim_adı": "ReaderCrowd",
+      "sektör": "Productivity"
+    },
+    {
+      "no": 321,
+      "girişim_adı": "Relate",
+      "sektör": "Wellness"
+    },
+    {
+      "no": 322,
+      "girişim_adı": "RES 360VR",
+      "sektör": "Wellness"
+    },
+    {
+      "no": 323,
+      "girişim_adı": "RobotQA",
+      "sektör": "Software"
+    },
+    {
+      "no": 324,
+      "girişim_adı": "SEMITA",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 325,
+      "girişim_adı": "Shifter Inc",
+      "sektör": "Productivity"
+    },
+    {
+      "no": 326,
+      "girişim_adı": "Shipink",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 327,
+      "girişim_adı": "Simovate",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 328,
+      "girişim_adı": "Sorbil",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 329,
+      "girişim_adı": "Upper Social",
+      "sektör": "Hrtech"
+    },
+    {
+      "no": 330,
+      "girişim_adı": "Vegan Kasap",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 331,
+      "girişim_adı": "Vox Aeris",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 332,
+      "girişim_adı": "WeeKen Studio",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 333,
+      "girişim_adı": "ZTECH",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 334,
+      "girişim_adı": "2Moons",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 335,
+      "girişim_adı": "Allergy Mate",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 336,
+      "girişim_adı": "Aorta",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 337,
+      "girişim_adı": "Artiwise",
+      "sektör": "Customer satisfaction"
+    },
+    {
+      "no": 338,
+      "girişim_adı": "Avisoff",
+      "sektör": "Electronics"
+    },
+    {
+      "no": 339,
+      "girişim_adı": "Bed Angel",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 340,
+      "girişim_adı": "BLACK PAW",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 341,
+      "girişim_adı": "Boly",
+      "sektör": "Sports"
+    },
+    {
+      "no": 342,
+      "girişim_adı": "Bonjo",
+      "sektör": "Social network"
+    },
+    {
+      "no": 343,
+      "girişim_adı": "CarbonSmart",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 344,
+      "girişim_adı": "CatchJobs",
+      "sektör": "Hrtech"
+    },
+    {
+      "no": 345,
+      "girişim_adı": "CepteDanışmanlık-AI",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 346,
+      "girişim_adı": "Concrete Hub",
+      "sektör": "Construction"
+    },
+    {
+      "no": 347,
+      "girişim_adı": "Coridor",
+      "sektör": "Social good"
+    },
+    {
+      "no": 348,
+      "girişim_adı": "Covertainer",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 349,
+      "girişim_adı": "Cross4Cloud",
+      "sektör": "Cloud"
+    },
+    {
+      "no": 350,
+      "girişim_adı": "Dancerena",
+      "sektör": "SaaS"
+    },
+    {
+      "no": 351,
+      "girişim_adı": "DEEPWISE",
+      "sektör": "Deeptech"
+    },
+    {
+      "no": 352,
+      "girişim_adı": "Dersheryerde.com",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 353,
+      "girişim_adı": "Docintur",
+      "sektör": "Social network"
+    },
+    {
+      "no": 354,
+      "girişim_adı": "Dreamer",
+      "sektör": "Design"
+    },
+    {
+      "no": 355,
+      "girişim_adı": "Edusyntech",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 356,
+      "girişim_adı": "Eudemoniagames",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 357,
+      "girişim_adı": "Ezlab",
+      "sektör": "Electronics"
+    },
+    {
+      "no": 358,
+      "girişim_adı": "Feed Protocol",
+      "sektör": "Web3"
+    },
+    {
+      "no": 359,
+      "girişim_adı": "Feedance",
+      "sektör": "Advertisement"
+    },
+    {
+      "no": 360,
+      "girişim_adı": "FlexEat",
+      "sektör": "Foodtech"
+    },
+    {
+      "no": 361,
+      "girişim_adı": "FQ CHARGİNG",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 362,
+      "girişim_adı": "Glyde",
+      "sektör": "Gaming"
+    },
+    {
+      "no": 363,
+      "girişim_adı": "Goldframer",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 364,
+      "girişim_adı": "gourami",
+      "sektör": "Software"
+    },
+    {
+      "no": 365,
+      "girişim_adı": "Hidance/Dance4fun",
+      "sektör": "Social network"
+    },
+    {
+      "no": 366,
+      "girişim_adı": "Intclinic",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 367,
+      "girişim_adı": "JetEngine",
+      "sektör": "Deeptech"
+    },
+    {
+      "no": 368,
+      "girişim_adı": "Kant Akademi",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 369,
+      "girişim_adı": "Kedi Mobil",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 370,
+      "girişim_adı": "latent_memories",
+      "sektör": "Event"
+    },
+    {
+      "no": 371,
+      "girişim_adı": "Ledgerise",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 372,
+      "girişim_adı": "LitNest",
+      "sektör": "Social network"
+    },
+    {
+      "no": 373,
+      "girişim_adı": "Martensit",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 374,
+      "girişim_adı": "Medyland",
+      "sektör": "Healthtech"
+    },
+    {
+      "no": 375,
+      "girişim_adı": "Meto",
+      "sektör": "Energy"
+    },
+    {
+      "no": 376,
+      "girişim_adı": "MUSIWARS",
+      "sektör": "Marketplace"
+    },
+    {
+      "no": 377,
+      "girişim_adı": "Omica",
+      "sektör": "Biotech"
+    },
+    {
+      "no": 378,
+      "girişim_adı": "Pomokit",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 379,
+      "girişim_adı": "PREPTEST",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 380,
+      "girişim_adı": "Qoordinate",
+      "sektör": "Logistics"
+    },
+    {
+      "no": 381,
+      "girişim_adı": "RAYMARE",
+      "sektör": "Agritech"
+    },
+    {
+      "no": 382,
+      "girişim_adı": "REBIOVIL",
+      "sektör": "Fashion & Beauty"
+    },
+    {
+      "no": 383,
+      "girişim_adı": "Seamaps",
+      "sektör": "Social network"
+    },
+    {
+      "no": 384,
+      "girişim_adı": "Step4life",
+      "sektör": "Sustainability"
+    },
+    {
+      "no": 385,
+      "girişim_adı": "Şarj Sepeti",
+      "sektör": "Energy"
+    },
+    {
+      "no": 386,
+      "girişim_adı": "text2test",
+      "sektör": "AI"
+    },
+    {
+      "no": 387,
+      "girişim_adı": "ThingsHappen",
+      "sektör": "Insurance"
+    },
+    {
+      "no": 388,
+      "girişim_adı": "UniTOni",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 389,
+      "girişim_adı": "Valufy",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 390,
+      "girişim_adı": "Waytogo",
+      "sektör": "Hrtech"
+    },
+    {
+      "no": 391,
+      "girişim_adı": "Who's in Town",
+      "sektör": "Social network"
+    },
+    {
+      "no": 392,
+      "girişim_adı": "Wordbaze",
+      "sektör": "Edutech"
+    },
+    {
+      "no": 393,
+      "girişim_adı": "Yanhak",
+      "sektör": "Hrtech"
+    },
+    {
+      "no": 394,
+      "girişim_adı": "ZETETIS",
+      "sektör": "Fintech"
+    },
+    {
+      "no": 395,
+      "girişim_adı": "Zikzak",
+      "sektör": "AI"
+    }
+  ]
+}
